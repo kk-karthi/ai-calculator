@@ -1,0 +1,23 @@
+{
+  "name": "ai-calculator",
+  "version": "1.0.0",
+  "description": "Desktop calculator built using AI-based SDLC with Electron and Node.js",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "jest"
+  },
+  "keywords": [
+    "calculator",
+    "electron",
+    "desktop",
+    "nodejs",
+    "ai-sdlc"
+  ],
+  "author": "kk-karthi",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^41.0.0",
+    "jest": "^29.7.0"
+  }
+}
